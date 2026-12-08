@@ -51,8 +51,8 @@ const prochainDirect = () => {
   return { titre: '', quand: '', compte: '' };
 };
 const MATCHS_AVENIR = [
-{ equipe: 'Seniors', iso: '2026-11-17', domicile: 'Sierra Leone', exterieur: 'RDC', competition: 'Éliminatoires CAN 2027 · 4e journée', heure: 'Heure à confirmer', lieu: 'Casablanca, Maroc (terrain neutre)' },
-{ equipe: 'U23', iso: '2026-11-17', domicile: 'Nigeria', exterieur: 'RDC', competition: 'CAN U23 2027 · 2e tour, retour', heure: '16:00', lieu: 'Nigeria' }
+{ equipe: 'Seniors', iso: '2027-03-24', domicile: 'Guinée équatoriale', exterieur: 'RDC', competition: 'Éliminatoires CAN 2027 · 5e journée', heure: 'Heure à confirmer', lieu: 'Guinée équatoriale' },
+{ equipe: 'Seniors', iso: '2027-03-28', domicile: 'RDC', exterieur: 'Zimbabwe', competition: 'Éliminatoires CAN 2027 · 6e journée', heure: 'Heure à confirmer', lieu: 'Kinshasa' }
 ];
 const prochainsMatchs = accent => {
   const iso = isoDe(kinNow());
@@ -78,7 +78,7 @@ const RUBRIQUES = { 'Léopards': '#F7D618', 'CAN 2027': '#2FA8FF', 'Mercato': '#
 const ACTUS_BRUTES = [
 { iso: '2026-12-08', exact: 1, rubrique: 'Autres sports', img: '0faf403f1c85d4824cbc7d062112f6ff', titre: 'Handball : les Léopards Dames qualifiées pour la Coupe du monde 2027 !', corps: `Immense fierté pour le sport congolais !
 L’équipe nationale féminine de handball de la RDC a décroché son billet pour la Coupe du monde 2027, en Hongrie, grâce à son parcours à la CAN de handball dames, disputée en Tunisie.
-Après avoir dominé le Maroc (35–18) en phase de groupes, les Léopards Dames, dirigées par Luís Monteiro, ont validé leur qualification ce mardi 8 décembre.
+Après avoir dominé le Maroc (35–18) en phase de groupes, les Léopards Dames, dirigées par Luís Monteiro, ont validé leur qualification ce mardi 8 décembre en battant le Cameroun (28–23).
 Les Congolaises retrouvent ainsi le Mondial, avec l’ambition d’aller encore plus loin dans cette CAN.
 Félicitations aux joueuses et au staff ! Tous derrière nos Léopards Dames !
 LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
@@ -314,6 +314,8 @@ Solide défensivement, impérial dans les duels et précieux tout au long du mat
 // ---------- Résultats des Léopards : [équipe, domicile, score, extérieur, info, couleur du score] ----------
 // équipe : 'Seniors', 'U23', 'Dames' ou 'Linafoot'. Couleur : '#3DD68C' victoire, '#FF6B6B' défaite, '#C9D0DD' nul.
 const RESULTATS_LEOPARDS = [
+['Seniors', 'Sierra Leone', '1 – 1', 'RDC', '17 nov. · Casablanca · Kadile', '#C9D0DD'],
+['U23', 'Nigeria', '4 – 0', 'RDC', '17 nov. · Ikenne · éliminés (2–4)', '#FF6B6B'],
 ['Seniors', 'RDC', '3 – 1', 'Sierra Leone', '12 nov. · Kinshasa · Wissa, Moutoussamy, Kayembe', '#3DD68C'],
 ['U23', 'RDC', '2 – 0', 'Nigeria', '13 nov. · Lubumbashi · 2e tour aller', '#3DD68C'],
 ['Dames', 'Côte d’Ivoire', '3 – 0', 'RDC', '13 oct. · Abidjan · éliminées (1–7)', '#FF6B6B'],
@@ -328,10 +330,10 @@ const RESULTATS_LEOPARDS = [
 
 // ---------- Classement du groupe E (CAN 2027) : [équipe, joués, gagnés, nuls, perdus, différence, points] ----------
 const GROUPE_E = [
-['RDC', 3, 3, 0, 0, '+5', 9],
-['Zimbabwe', 3, 1, 1, 1, '0', 4],
-['Guinée équatoriale', 3, 1, 1, 1, '−1', 4],
-['Sierra Leone', 3, 0, 0, 3, '−4', 0]
+['RDC', 4, 3, 1, 0, '+5', 10],
+['Zimbabwe', 4, 2, 1, 1, '+3', 7],
+['Guinée équatoriale', 4, 1, 1, 2, '−4', 4],
+['Sierra Leone', 4, 0, 1, 3, '−4', 1]
 ];
 
 // ---------- Autres groupes des éliminatoires CAN 2027 : [équipe, joués, gagnés, nuls, perdus, différence, points] ----------
@@ -355,15 +357,16 @@ const CAN_GROUPES = [
 // journees : résultats [domicile, buts domicile, buts extérieur, extérieur].
 // Match à venir : [domicile, null, null, extérieur, 'heure', 'stade'] ; match reporté : [domicile, null, null, extérieur, 'Reporté'].
 const LINAFOOT = {
-  miseAJour: '14 novembre 2026',
+  miseAJour: '3 décembre 2026 (classement au 14 novembre)',
   groupes: [
     { nom: 'Groupe A', classement: [['AS Malole', 9, 5], ['CS Manika', 8, 5], ['FC Tanganyika', 7, 5], ['Blessing FC', 6, 4], ['FC Lubumbashi Sport', 6, 4], ['FC Saint-Eloi Lupopo', 5, 3], ['CS Don Bosco', 5, 3], ['AS Simba', 5, 4], ['AS Saint-Luc', 5, 5], ['AS New Soger', 4, 5], ['AS Butras', 3, 4], ['SM Sanga Balende', 2, 4], ['TP Mazembe', 1, 1]], clubs: ['TP Mazembe', 'FC Saint-Eloi Lupopo', 'AS New Soger', 'CS Don Bosco', 'AS Malole', 'AS Simba', 'AS Saint-Luc', 'CS Manika', 'SM Sanga Balende', 'FC Tanganyika', 'Blessing FC', 'AS Butras', 'FC Lubumbashi Sport'] },
     { nom: 'Groupe B', classement: [['AF Ufalya Simba', 12, 5], ['Céleste FC', 12, 6], ['FC MK', 9, 5], ['Étoile du Kivu', 8, 4], ['AS Maniema Union', 7, 3], ['AS Dauphin Noir', 6, 5], ['FC Renaissance du Congo', 4, 4], ['Étoile du Congo', 4, 4], ['AS Vita Club', 3, 2], ['Aigles du Congo', 3, 4], ['AC Rangers', 2, 4], ['New Jak FC', 2, 4], ['Novakin FC', 0, 4]], clubs: ['AS Vita Club', 'AC Rangers', 'Aigles du Congo', 'FC MK', 'AS Dauphin Noir', 'Étoile du Kivu', 'AF Ufalya Simba', 'Novakin FC', 'Céleste FC', 'New Jak FC', 'AS Maniema Union', 'Étoile du Congo', 'FC Renaissance du Congo'] }
   ],
   journees: [
-    { nom: 'Prochains matchs', matchs: [
-      ['AS Dauphin Noir', null, null, 'FC Renaissance du Congo', 'N.C.'],
-      ['CS Don Bosco', null, null, 'FC Saint-Eloi Lupopo', 'N.C.']
+    { nom: 'Groupe B · 2–3 décembre', matchs: [
+      ['Aigles du Congo', 1, 0, 'Étoile du Kivu'],
+      ['AS Dauphin Noir', 0, 0, 'Céleste FC'],
+      ['AF Ufalya Simba', 1, 1, 'AS Vita Club']
     ] },
     { nom: 'Journée 5 · mercredi 11 novembre', matchs: [
       ['CS Manika', 2, 1, 'AS Butras'],
