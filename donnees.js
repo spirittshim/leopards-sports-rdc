@@ -51,6 +51,7 @@ const prochainDirect = () => {
   return { titre: '', quand: '', compte: '' };
 };
 const MATCHS_AVENIR = [
+{ equipe: 'Handball', iso: '2026-12-10', domicile: 'RDC', exterieur: 'Congo-Brazzaville', competition: 'CAN handball dames 2026 · demi-finale', heure: 'Heure à confirmer', lieu: 'Hammamet, Tunisie' },
 { equipe: 'Seniors', iso: '2027-03-24', domicile: 'Guinée équatoriale', exterieur: 'RDC', competition: 'Éliminatoires CAN 2027 · 5e journée', heure: 'Heure à confirmer', lieu: 'Guinée équatoriale' },
 { equipe: 'Seniors', iso: '2027-03-28', domicile: 'RDC', exterieur: 'Zimbabwe', competition: 'Éliminatoires CAN 2027 · 6e journée', heure: 'Heure à confirmer', lieu: 'Kinshasa' }
 ];
@@ -64,6 +65,7 @@ const prochainsMatchs = accent => {
   });
 };
 const INFOS = (() => { const l = [
+'Handball : derby des deux Congo ! RDC – Congo-Brazzaville en demi-finale de la CAN dames, ce jeudi 10 décembre à Hammamet',
 'Boxe : Martin Bakole affronte Deontay Wilder ce vendredi 11 décembre à Cardiff — combat à suivre sur Netflix',
 'Handball : les Léopards Dames qualifiées pour le Mondial 2027 après leur victoire 28–23 face au Cameroun !',
 'FECOFA : la France financera 70 % de la modernisation du centre technique national Kurara Mpova',
@@ -77,6 +79,12 @@ const INFOS = (() => { const l = [
 const FB = 'https://www.facebook.com/profile.php?id=61590105838644';
 const RUBRIQUES = { 'Léopards': '#F7D618', 'CAN 2027': '#2FA8FF', 'Mercato': '#3DD68C', 'Officiel': '#FF8A5B', 'Talents': '#5BD1D7', 'Linafoot': '#2E9E4F', 'Foot féminin': '#FF7AB6', 'Autres sports': '#B48CFF', 'CAF': '#E8C547', 'Coupe du Monde': '#8FA8E8', 'Hommage': '#A3ACBD' };
 const ACTUS_BRUTES = [
+{ iso: '2026-12-08', exact: 1, rubrique: 'Autres sports', img: '', titre: 'Le derby des deux Congo ! Qui ira en finale ?', corps: `Kinshasa contre Brazzaville !
+Les Léopards Dames de handball affrontent les Diables Rouges du Congo-Brazzaville en demi-finale de la CAN féminine de handball 2026, ce jeudi 10 décembre à Hammamet (Tunisie).
+Après leur victoire face au Cameroun (28–23) et leur qualification pour le Mondial 2027, les Congolaises veulent maintenant une place en finale. En face, les Diables Rouges ont dominé la Guinée (32–24) en quart de finale.
+Un duel fraternel, mais une place en finale est en jeu !
+Tous derrière nos Léopards Dames ! Allez la RDC !
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
 { iso: '2026-12-08', exact: 1, rubrique: 'Autres sports', img: '0c21cefa9c2555e45afe6a37d384f62b', titre: 'Martin Bakole face à Deontay Wilder : le Congo attend son champion !', corps: `Le rendez-vous est pris !
 Ce vendredi 11 décembre, le poids lourd congolais Martin Bakole croisera les gants avec l’Américain Deontay Wilder, ancien champion du monde WBC, au Principality Stadium de Cardiff, au pays de Galles.
 Un combat de prestige en 10 reprises, programmé juste avant le choc Tyson Fury – Anthony Joshua, qui offre au Congolais une nouvelle occasion de faire parler son talent sur la scène internationale.
