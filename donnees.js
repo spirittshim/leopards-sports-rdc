@@ -82,6 +82,39 @@ Après avoir dominé le Maroc (35–18) en phase de groupes, les Léopards Dames
 Les Congolaises retrouvent ainsi le Mondial, avec l’ambition d’aller encore plus loin dans cette CAN.
 Félicitations aux joueuses et au staff ! Tous derrière nos Léopards Dames !
 LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'Linafoot', img: '', titre: 'Ligue 1 : le TP Mazembe accroché par l’AS Simba (1–1) !', corps: `Les Corbeaux repartent avec un point seulement !
+Le TP Mazembe a été tenu en échec par l’AS Simba (1–1) en championnat national Illicocash Ligue 1, dans le groupe A.
+Les Lushois n’ont pas réussi à faire la différence face à une équipe de Simba accrocheuse et bien organisée.
+Un résultat qui freine encore Mazembe dans sa course au haut du classement.
+Les Corbeaux devront vite se reprendre lors des prochaines journées !
+Ne manquez rien de l’actualité du sport congolais ! Abonnez-vous à LÉOPARDS SPORTS RDC et partagez nos publications.
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'Autres sports', img: '', titre: 'Basket fauteuil : nos championnes d’Afrique en difficulté à Kinshasa', corps: `Alerte sportive !
+Les Léopards dames de basket fauteuil, championnes d’Afrique et qualifiées pour la Coupe du monde 2027, auraient été expulsées de leur hôtel à Kinshasa faute de paiement.
+Une situation difficile pour des athlètes qui font briller le drapeau congolais sur la scène continentale.
+LÉOPARDS SPORTS RDC appelle les autorités sportives à tout mettre en œuvre pour offrir à nos championnes des conditions dignes de leur rang.
+Elles nous ont rendus fiers. À nous de les soutenir !
+Ne manquez rien de l’actualité du sport congolais ! Abonnez-vous à LÉOPARDS SPORTS RDC et partagez nos publications.
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'Autres sports', img: '', titre: 'Boxe : Ferdinand Ilunga Luyoyo élu président de l’IBA Afrique !', corps: `Un Congolais à la tête de la boxe africaine !
+Ferdinand Ilunga Luyoyo a été élu président de l’IBA Afrique pour un mandat de quatre ans.
+Une nouvelle responsabilité de taille pour le dirigeant congolais, et une belle reconnaissance pour la RDC sur la scène sportive continentale.
+Félicitations à Ferdinand Ilunga Luyoyo et bon mandat !
+Ne manquez rien de l’actualité du sport congolais ! Abonnez-vous à LÉOPARDS SPORTS RDC et partagez nos publications.
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'CAF', img: '', titre: 'Coupe de la Confédération : Maniema Union tombe en Zambie', corps: `Soirée difficile pour les Unionistes !
+L’AS Maniema Union s’est inclinée en Zambie face à Red Arrows, en Coupe de la Confédération africaine de la CAF.
+Une défaite qui complique la mission du club de Kindu dans cette compétition continentale.
+Les Unionistes devront réagir rapidement pour garder leurs chances intactes.
+Tous derrière Maniema Union !
+Ne manquez rien de l’actualité du sport congolais ! Abonnez-vous à LÉOPARDS SPORTS RDC et partagez nos publications.
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'Officiel', img: '', titre: 'FECOFA : la France financera 70 % de la modernisation du centre Kurara Mpova', corps: `Un nouveau souffle pour le football congolais !
+La France financera 70 % des travaux de modernisation du centre technique national Kurara Mpova, à Kinshasa.
+Un projet important pour la formation de nos jeunes talents, la préparation des sélections nationales et le développement du football en RDC.
+De meilleures infrastructures aujourd’hui, de meilleurs Léopards demain !
+Ne manquez rien de l’actualité du sport congolais ! Abonnez-vous à LÉOPARDS SPORTS RDC et partagez nos publications.
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
 { iso: '2026-11-13', exact: 1, rubrique: 'Léopards', img: 'eec3abe47c17125d00ae932b258926ad', titre: 'Coup de tonnerre à Lubumbashi ! Les Léopards U23 terrassent le Nigeria (2–0) !', corps: `La RDC s’impose face au Nigeria (2–0), ce vendredi 13 novembre au stade TP Mazembe de Lubumbashi, en manche aller du deuxième tour des éliminatoires de la CAN U-23 Égypte 2027.
 Un but contre son camp et une réalisation de Filozofe Mambete (35e) offrent une belle victoire aux hommes de Guy Bukasa.
 Match retour : mardi 17 novembre à 16h00 (heure de Kinshasa), au Nigeria.
