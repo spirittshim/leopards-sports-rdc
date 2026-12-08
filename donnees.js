@@ -134,11 +134,12 @@ Les Unionistes devront réagir rapidement pour garder leurs chances intactes.
 Tous derrière Maniema Union !
 Ne manquez rien de l’actualité du sport congolais ! Abonnez-vous à LÉOPARDS SPORTS RDC et partagez nos publications.
 LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
-{ iso: '2026-12-08', exact: 1, rubrique: 'Officiel', img: '', titre: 'FECOFA : la France financera 70 % de la modernisation du centre Kurara Mpova', corps: `Un nouveau souffle pour le football congolais !
-La France financera 70 % des travaux de modernisation du centre technique national Kurara Mpova, à Kinshasa.
-Un projet important pour la formation de nos jeunes talents, la préparation des sélections nationales et le développement du football en RDC.
-De meilleures infrastructures aujourd’hui, de meilleurs Léopards demain !
-Ne manquez rien de l’actualité du sport congolais ! Abonnez-vous à LÉOPARDS SPORTS RDC et partagez nos publications.
+{ iso: '2026-12-08', exact: 1, rubrique: 'Officiel', img: '', titre: 'FECOFA : la France financera 70 % de la modernisation du centre Kurara Mpova', corps: `Bonne nouvelle pour le football congolais !
+La RDC franchit une nouvelle étape dans la modernisation de son football : un accord vient d’être signé entre la RDC et la France pour la modernisation du Centre technique national Kurara Mpova, à Kinshasa.
+La France prendra en charge plus de 70 % du financement des travaux.
+Objectif : améliorer la formation des jeunes talents, renforcer les infrastructures et préparer les futures générations des Léopards.
+Un investissement important pour l’avenir du football congolais !
+Le talent congolais mérite de grandes infrastructures !
 LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
 { iso: '2026-11-13', exact: 1, rubrique: 'Léopards', img: 'eec3abe47c17125d00ae932b258926ad', titre: 'Coup de tonnerre à Lubumbashi ! Les Léopards U23 terrassent le Nigeria (2–0) !', corps: `La RDC s’impose face au Nigeria (2–0), ce vendredi 13 novembre au stade TP Mazembe de Lubumbashi, en manche aller du deuxième tour des éliminatoires de la CAN U-23 Égypte 2027.
 Un but contre son camp et une réalisation de Filozofe Mambete (35e) offrent une belle victoire aux hommes de Guy Bukasa.
