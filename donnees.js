@@ -64,12 +64,12 @@ const prochainsMatchs = accent => {
   });
 };
 const INFOS = (() => { const l = [
-'Coup de tonnerre à Lubumbashi ! Les Léopards U23 terrassent le Nigeria (2–0) !',
-'Éliminatoires CAN 2027 : RDC 3–1 Sierra Leone ! Wissa, Moutoussamy et Kayembe buteurs — les Léopards seuls en tête du groupe E avec 9 points',
-'Prochain match : Sierra Leone – RDC le mardi 17 novembre à Casablanca (Maroc), sur terrain neutre — éliminatoires CAN 2027',
-'3 matchs, 3 victoires : les Léopards peuvent viser la qualification pour la CAN 2027 dès mardi à Casablanca',
-'Léopards U23 : match retour au Nigeria le mardi 17 novembre à 16h00 (heure de Kinshasa) — les jeunes Léopards sont proches de la qualification',
-'Linafoot (5e journée) : AS Malole en tête du groupe A avec 9 points — AF Ufalya Simba et Céleste FC en tête du groupe B avec 12 points',
+'Handball : les Léopards Dames qualifiées pour le Mondial 2027 après leur victoire 28–23 face au Cameroun !',
+'FECOFA : la France financera 70 % de la modernisation du centre technique national Kurara Mpova',
+'Boxe : Ferdinand Ilunga Luyoyo élu président de l’IBA Afrique pour quatre ans',
+'Basket fauteuil : les championnes d’Afrique, qualifiées pour le Mondial 2027, dans une situation préoccupante à Kinshasa',
+'Éliminatoires CAN 2027 : la RDC en tête du groupe E avec 10 points — prochain match : Guinée équatoriale – RDC le 24 mars 2027',
+'Linafoot : le TP Mazembe accroché par l’AS Simba (1–1) — Coupe de la CAF : Maniema Union battu en Zambie par Red Arrows',
 'En direct sur notre site : onglet Vidéos → « En direct », le live s’affiche automatiquement',
 'Merci à notre sponsor Inspire Photo',
 'Suivez tous nos directs sur YouTube, Facebook, Instagram, X et Twitch' ]; return l.concat(l); })();
