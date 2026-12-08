@@ -67,6 +67,9 @@ const prochainsMatchs = accent => {
 const INFOS = (() => { const l = [
 'Handball : derby des deux Congo ! RDC – Congo-Brazzaville en demi-finale de la CAN dames, ce jeudi 10 décembre à Hammamet',
 'Boxe : Martin Bakole affronte Deontay Wilder ce vendredi 11 décembre à Cardiff — combat à suivre sur Netflix',
+'CAF Awards 2026 : Chancel Mbemba et Yoane Wissa dans le onze type africain de l’année',
+'Décès de deux joueurs : le ministre des Sports convoque une réunion d’urgence avec la FECOFA et la LINAFOOT',
+'Linafoot : l’AS Simba bat le FC Tanganyika 2–0 à Kolwezi — Mercato : Johan Bilingi signe au FC Gjilani (Kosovo)',
 'Handball : les Léopards Dames qualifiées pour le Mondial 2027 après leur victoire 28–23 face au Cameroun !',
 'FECOFA : la France financera 70 % de la modernisation du centre technique national Kurara Mpova',
 'Boxe : Ferdinand Ilunga Luyoyo élu président de l’IBA Afrique pour quatre ans',
@@ -79,6 +82,30 @@ const INFOS = (() => { const l = [
 const FB = 'https://www.facebook.com/profile.php?id=61590105838644';
 const RUBRIQUES = { 'Léopards': '#F7D618', 'CAN 2027': '#2FA8FF', 'Mercato': '#3DD68C', 'Officiel': '#FF8A5B', 'Talents': '#5BD1D7', 'Linafoot': '#2E9E4F', 'Foot féminin': '#FF7AB6', 'Autres sports': '#B48CFF', 'CAF': '#E8C547', 'Coupe du Monde': '#8FA8E8', 'Hommage': '#A3ACBD' };
 const ACTUS_BRUTES = [
+{ iso: '2026-12-08', exact: 1, rubrique: 'Officiel', img: '', titre: 'Décès de deux joueurs : le ministre des Sports convoque une réunion d’urgence', corps: `Le gouvernement réagit après les drames survenus sur nos terrains.
+Après deux décès en cinq jours, le ministre des Sports et Loisirs a convoqué une réunion d’urgence avec la FECOFA, la LINAFOOT, le CNMS (Conseil national de la médecine du sport), des experts du ministère de la Santé et le Comité olympique congolais.
+Objectif : comprendre les causes de ces décès et évaluer la prise en charge médicale dans nos stades.
+Shekinah Wankina N’Simba (FC Magheria) s’est effondré le 3 décembre à Kisangani, et Malumalu (FC Lubumbashi Sport) est décédé ce mardi 8 décembre après un malaise en plein match face au CS Don Bosco, au stade TP Mazembe. La rencontre a été arrêtée à la mi-temps.
+Examens cardiaques avant la saison, défibrillateurs, ambulances obligatoires à chaque match : les attentes sont fortes. Aucune décision n’a encore été annoncée.
+LÉOPARDS SPORTS RDC suivra ce dossier de près.
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'Linafoot', img: '', titre: 'Ligue 1 : l’AS Simba s’offre le FC Tanganyika (2–0) !', corps: `Victoire solide pour l’AS Simba !
+Ce mardi 8 décembre, au stade Dominique Diur de Kolwezi, l’AS Simba a battu le FC Tanganyika 2–0, lors de la 9e journée de la phase préliminaire de la Linafoot.
+Kinda Kalombo a ouvert le score juste après la pause (47e), sur une passe de Mbuka, avant qu’Augustin Lomalisa ne scelle la victoire dans le temps additionnel (90e+4).
+Un succès précieux pour les hommes de John Birindwa, tandis que le club de Kalemie s’enfonce dans le doute.
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'Mercato', img: '', titre: 'Transfert : Johan Bilingi rebondit au FC Gjilani, au Kosovo', corps: `Johan Bilingi a retrouvé un club !
+Sans club depuis le début de la saison, le latéral droit congolais s’est officiellement engagé avec le FC Gjilani, en première division du Kosovo, pour les six derniers mois de la saison.
+Passé par Dunkerque, Guingamp, Concarneau et le Spartak Subotica (Serbie), Bilingi a déjà connu sa première sortie : un nul 1–1 face au leader, Prishtina, lors de la 16e journée.
+Gjilani occupe la 4e place du championnat sur 10 équipes.
+Bonne chance à lui dans cette nouvelle aventure !
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
+{ iso: '2026-12-08', exact: 1, rubrique: 'Léopards', img: '', titre: 'CAF Awards 2026 : Chancel Mbemba et Yoane Wissa dans le onze type africain !', corps: `Deux Léopards parmi les meilleurs d’Afrique !
+Lors de la cérémonie des CAF Awards 2026, organisée le mercredi 2 décembre à Lagos (Nigeria), le défenseur Chancel Mbemba et l’attaquant Yoane Wissa ont été retenus dans l’équipe type africaine de l’année.
+Une belle récompense pour deux cadres des Léopards, au terme d’une année historique marquée par la participation de la RDC à la Coupe du monde 2026.
+Le Marocain Achraf Hakimi a été sacré Joueur africain de l’année.
+Bravo à nos Léopards, fierté du football congolais !
+LÉOPARDS SPORTS RDC – Toute l’actualité du sport congolais !` },
 { iso: '2026-12-08', exact: 1, rubrique: 'Autres sports', img: 'c5638255fbdaaa901d746e301bddf517', titre: 'Le derby des deux Congo ! Qui ira en finale ?', corps: `Kinshasa contre Brazzaville !
 Les Léopards Dames de handball affrontent les Diables Rouges du Congo-Brazzaville en demi-finale de la CAN féminine de handball 2026, ce jeudi 10 décembre à Hammamet (Tunisie).
 Après leur victoire face au Cameroun (28–23) et leur qualification pour le Mondial 2027, les Congolaises veulent maintenant une place en finale. En face, les Diables Rouges ont dominé la Guinée (32–24) en quart de finale.
@@ -420,12 +447,15 @@ const CAN_GROUPES = [
 // journees : résultats [domicile, buts domicile, buts extérieur, extérieur].
 // Match à venir : [domicile, null, null, extérieur, 'heure', 'stade'] ; match reporté : [domicile, null, null, extérieur, 'Reporté'].
 const LINAFOOT = {
-  miseAJour: '3 décembre 2026 (classement au 14 novembre)',
+  miseAJour: '8 décembre 2026 (classement au 14 novembre)',
   groupes: [
     { nom: 'Groupe A', classement: [['AS Malole', 9, 5], ['CS Manika', 8, 5], ['FC Tanganyika', 7, 5], ['Blessing FC', 6, 4], ['FC Lubumbashi Sport', 6, 4], ['FC Saint-Eloi Lupopo', 5, 3], ['CS Don Bosco', 5, 3], ['AS Simba', 5, 4], ['AS Saint-Luc', 5, 5], ['AS New Soger', 4, 5], ['AS Butras', 3, 4], ['SM Sanga Balende', 2, 4], ['TP Mazembe', 1, 1]], clubs: ['TP Mazembe', 'FC Saint-Eloi Lupopo', 'AS New Soger', 'CS Don Bosco', 'AS Malole', 'AS Simba', 'AS Saint-Luc', 'CS Manika', 'SM Sanga Balende', 'FC Tanganyika', 'Blessing FC', 'AS Butras', 'FC Lubumbashi Sport'] },
     { nom: 'Groupe B', classement: [['AF Ufalya Simba', 12, 5], ['Céleste FC', 12, 6], ['FC MK', 9, 5], ['Étoile du Kivu', 8, 4], ['AS Maniema Union', 7, 3], ['AS Dauphin Noir', 6, 5], ['FC Renaissance du Congo', 4, 4], ['Étoile du Congo', 4, 4], ['AS Vita Club', 3, 2], ['Aigles du Congo', 3, 4], ['AC Rangers', 2, 4], ['New Jak FC', 2, 4], ['Novakin FC', 0, 4]], clubs: ['AS Vita Club', 'AC Rangers', 'Aigles du Congo', 'FC MK', 'AS Dauphin Noir', 'Étoile du Kivu', 'AF Ufalya Simba', 'Novakin FC', 'Céleste FC', 'New Jak FC', 'AS Maniema Union', 'Étoile du Congo', 'FC Renaissance du Congo'] }
   ],
   journees: [
+    { nom: 'Groupe A · mardi 8 décembre', matchs: [
+      ['AS Simba', 2, 0, 'FC Tanganyika']
+    ] },
     { nom: 'Groupe B · 2–3 décembre', matchs: [
       ['Aigles du Congo', 1, 0, 'Étoile du Kivu'],
       ['AS Dauphin Noir', 0, 0, 'Céleste FC'],
